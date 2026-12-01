@@ -1,0 +1,15 @@
+{
+  "jpeg": {
+    "quality": 80,
+    "progressive": true
+  },
+  "webp": {
+    "quality": 78
+  },
+  "avif": {
+    "quality": 65
+  },
+  "png": {
+    "compressionLevel": 8
+  }
+}
