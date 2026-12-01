@@ -25,12 +25,39 @@
         </header>
 
         <figure class="foto-destacada">
-          <img
-            src="../img/salmorejo-principal.jpg"
-            alt="Presentación principal de salmorejo cordobés servido en bol cerámico tradicional"
-            width="900"
-            height="500"
-          />
+          <picture>
+            <!-- Móvil-->
+            <source
+              media="(max-width: 639px)"
+              srcset="../img/salmorejo-principal-movil.jpg?as=avif&width=600"
+              type="image/avif"
+            />
+            <source
+              media="(max-width: 639px)"
+              srcset="../img/salmorejo-principal-movil.jpg?as=webp&width=600"
+              type="image/webp"
+            />
+
+            <!-- Escritorio-->
+            <source
+              media="(min-width: 640px)"
+              srcset="../img/salmorejo-principal.jpg?as=avif&width=900"
+              type="image/avif"
+            />
+            <source
+              media="(min-width: 640px)"
+              srcset="../img/salmorejo-principal.jpg?as=webp&width=900"
+              type="image/webp"
+            />
+
+            <!-- Fallback-->
+            <img
+              src="../img/salmorejo-principal.jpg?width=900"
+              alt="Presentación principal de salmorejo cordobés servido en bol cerámico tradicional"
+              width="900"
+              height="500"
+            />
+          </picture>
           <figcaption>Salmorejo elaborado según el canon tradicional cordobés.</figcaption>
         </figure>
 
@@ -59,33 +86,80 @@
           <h2>Ingredientes y fases clave</h2>
           <div class="grid-galeria">
             <figure>
-              <img
-                src="../img/salmorejo-ingredientes.jpg"
-                alt="Tomates pera maduros, dientes de ajo morado y pan de hogaza cortado"
-                width="350"
-                height="240"
-                loading="lazy"
-              />
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="
+                    ../img/salmorejo-ingredientes.jpg?as=webp&width=350 350w,
+                    ../img/salmorejo-ingredientes.jpg?as=webp&width=700 700w
+                  "
+                  sizes="(max-width: 719px) 95vw, 270px"
+                />
+                <img
+                  src="../img/salmorejo-ingredientes.jpg?width=350"
+                  srcset="
+                    ../img/salmorejo-ingredientes.jpg?width=350 350w,
+                    ../img/salmorejo-ingredientes.jpg?width=700 700w
+                  "
+                  sizes="(max-width: 719px) 95vw, 270px"
+                  alt="Tomates pera maduros, dientes de ajo morado y pan de hogaza cortado"
+                  width="350"
+                  height="240"
+                  loading="lazy"
+                />
+              </picture>
               <figcaption>1. Selección de tomates de pera y pan de miga densa.</figcaption>
             </figure>
+
             <figure>
-              <img
-                src="../img/salmorejo-emulsion.jpg"
-                alt="Emulsión del puré de tomate y pan al añadir aceite de oliva virgen extra"
-                width="350"
-                height="240"
-                loading="lazy"
-              />
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="
+                    ../img/salmorejo-emulsion.jpg?as=webp&width=350 350w,
+                    ../img/salmorejo-emulsion.jpg?as=webp&width=700 700w
+                  "
+                  sizes="(max-width: 719px) 95vw, 270px"
+                />
+                <img
+                  src="../img/salmorejo-emulsion.jpg?width=350"
+                  srcset="
+                    ../img/salmorejo-emulsion.jpg?width=350 350w,
+                    ../img/salmorejo-emulsion.jpg?width=700 700w
+                  "
+                  sizes="(max-width: 719px) 95vw, 270px"
+                  alt="Emulsión del puré de tomate y pan al añadir aceite de oliva virgen extra"
+                  width="350"
+                  height="240"
+                  loading="lazy"
+                />
+              </picture>
               <figcaption>2. Emulsión progresiva con aceite virgen extra.</figcaption>
             </figure>
+
             <figure>
-              <img
-                src="../img/salmorejo-guarnicion.jpg"
-                alt="Primer plano de huevo cocido picado y taquitos de jamón ibérico"
-                width="350"
-                height="240"
-                loading="lazy"
-              />
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="
+                    ../img/salmorejo-guarnicion.jpg?as=webp&width=350 350w,
+                    ../img/salmorejo-guarnicion.jpg?as=webp&width=700 700w
+                  "
+                  sizes="(max-width: 719px) 95vw, 270px"
+                />
+                <img
+                  src="../img/salmorejo-guarnicion.jpg?width=350"
+                  srcset="
+                    ../img/salmorejo-guarnicion.jpg?width=350 350w,
+                    ../img/salmorejo-guarnicion.jpg?width=700 700w
+                  "
+                  sizes="(max-width: 719px) 95vw, 270px"
+                  alt="Primer plano de huevo cocido picado y taquitos de jamón ibérico"
+                  width="350"
+                  height="240"
+                  loading="lazy"
+                />
+              </picture>
               <figcaption>3. Guarnición de jamón serrano y huevo cocido.</figcaption>
             </figure>
           </div>

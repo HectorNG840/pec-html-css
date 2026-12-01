@@ -25,7 +25,39 @@
       </header>
 
       <figure class="foto-destacada">
-        <img src="../img/carrillada-principal.jpg" alt="Plato hondo con piezas de carrillada tierna bañadas en salsa densa de reducción de vino" width="900" height="500">
+        <picture>
+          <!-- Móvil-->
+          <source
+            media="(max-width: 639px)"
+            srcset="../img/carrillada-principal-movil.jpg?as=avif&width=600"
+            type="image/avif"
+          />
+          <source
+            media="(max-width: 639px)"
+            srcset="../img/carrillada-principal-movil.jpg?as=webp&width=600"
+            type="image/webp"
+          />
+
+          <!-- Escritorio-->
+          <source
+            media="(min-width: 640px)"
+            srcset="../img/carrillada-principal.jpg?as=avif&width=900"
+            type="image/avif"
+          />
+          <source
+            media="(min-width: 640px)"
+            srcset="../img/carrillada-principal.jpg?as=webp&width=900"
+            type="image/webp"
+          />
+
+          <!-- Fallback -->
+          <img
+            src="../img/carrillada-principal.jpg?width=900"
+            alt="Plato hondo con piezas de carrillada tierna bañadas en salsa densa de reducción de vino"
+            width="900"
+            height="500"
+          />
+        </picture>
         <figcaption>Carrillada melosa estofada lentamente con vino Pedro Ximénez.</figcaption>
       </figure>
 
@@ -45,15 +77,80 @@
         <h2>Fases de la elaboración</h2>
         <div class="grid-galeria">
           <figure>
-            <img src="../img/carrillada-sellado.jpg" alt="Piezas de carrillada dorándose en sartén con aceite caliente" width="350" height="240" loading="lazy">
+            <picture>
+              <source
+                type="image/webp"
+                srcset="
+                  ../img/carrillada-sellado.jpg?as=webp&width=350 350w,
+                  ../img/carrillada-sellado.jpg?as=webp&width=700 700w
+                "
+                sizes="(max-width: 719px) 95vw, 270px"
+              />
+              <img
+                src="../img/carrillada-sellado.jpg?width=350"
+                srcset="
+                  ../img/carrillada-sellado.jpg?width=350 350w,
+                  ../img/carrillada-sellado.jpg?width=700 700w
+                "
+                sizes="(max-width: 719px) 95vw, 270px"
+                alt="Piezas de carrillada dorándose en sartén con aceite caliente"
+                width="350"
+                height="240"
+                loading="lazy"
+              />
+            </picture>
             <figcaption>1. Sellado inicial de la carne a alta temperatura.</figcaption>
           </figure>
+
           <figure>
-            <img src="../img/carrillada-verduras.jpg" alt="Sofrito de cebolla y zanahoria pochándose con hierbas aromáticas" width="350" height="240" loading="lazy">
+            <picture>
+              <source
+                type="image/webp"
+                srcset="
+                  ../img/carrillada-verduras.jpg?as=webp&width=350 350w,
+                  ../img/carrillada-verduras.jpg?as=webp&width=700 700w
+                "
+                sizes="(max-width: 719px) 95vw, 270px"
+              />
+              <img
+                src="../img/carrillada-verduras.jpg?width=350"
+                srcset="
+                  ../img/carrillada-verduras.jpg?width=350 350w,
+                  ../img/carrillada-verduras.jpg?width=700 700w
+                "
+                sizes="(max-width: 719px) 95vw, 270px"
+                alt="Sofrito de cebolla y zanahoria pochándose con hierbas aromáticas"
+                width="350"
+                height="240"
+                loading="lazy"
+              />
+            </picture>
             <figcaption>2. Pochado de las verduras.</figcaption>
           </figure>
+
           <figure>
-            <img src="../img/carrillada-vino.jpg" alt="Vino dulce Pedro Ximénez vertido sobre el guiso para desglasar la cazuela" width="350" height="240" loading="lazy">
+            <picture>
+              <source
+                type="image/webp"
+                srcset="
+                  ../img/carrillada-vino.jpg?as=webp&width=350 350w,
+                  ../img/carrillada-vino.jpg?as=webp&width=700 700w
+                "
+                sizes="(max-width: 719px) 95vw, 270px"
+              />
+              <img
+                src="../img/carrillada-vino.jpg?width=350"
+                srcset="
+                  ../img/carrillada-vino.jpg?width=350 350w,
+                  ../img/carrillada-vino.jpg?width=700 700w
+                "
+                sizes="(max-width: 719px) 95vw, 270px"
+                alt="Vino dulce Pedro Ximénez vertido sobre el guiso para desglasar la cazuela"
+                width="350"
+                height="240"
+                loading="lazy"
+              />
+            </picture>
             <figcaption>3. Desglasado y reducción del vino Pedro Ximénez.</figcaption>
           </figure>
         </div>
