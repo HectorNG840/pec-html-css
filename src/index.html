@@ -6,19 +6,73 @@
     <meta name="description" content="Portal gastronómico dedicado a las recetas y tradiciones culinarias del sur." />
     <title>Sabores del Sur</title>
     <link rel="stylesheet" href="./scss/main.scss" />
+    <link rel="icon" type="image/svg+xml" href="./img/favicon.svg" />
   </head>
   <body>
     <include src="components/header.html"></include>
 
     <main id="contenido-principal">
       <section class="bloque-portada">
-        <div class="contenedor">
-          <h1>Gastronomía del Sur: Memoria y Fogón</h1>
-          <p class="texto-entradilla">
-            Descubre la esencia de los platos populares andaluces, su historia y técnicas transmitidas de generación en
-            generación.
-          </p>
-          <a href="/categoria/" class="boton-principal">Ver catálogo de recetas</a>
+        <div class="contenedor contenedor-portada">
+          <div class="texto-portada">
+            <div class="emblema-portada">
+              <svg
+                class="svg-fogon"
+                viewBox="0 0 60 60"
+                width="56"
+                height="56"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <line class="vapor vapor-1" x1="20" y1="22" x2="20" y2="12" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                <line class="vapor vapor-2" x1="30" y1="20" x2="30" y2="8" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                <line class="vapor vapor-3" x1="40" y1="22" x2="40" y2="12" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+
+                <rect x="8" y="28" width="44" height="5" rx="2" fill="currentColor" />
+                <rect x="12" y="33" width="36" height="18" rx="8" fill="currentColor" />
+              </svg>
+              <span class="subtitulo-emblema">Cocina tradicional andaluza</span>
+            </div>
+
+            <h1>Gastronomía del Sur: Memoria y Fogón</h1>
+            <p class="texto-entradilla">
+              Descubre la esencia de los platos populares andaluces, su historia y técnicas transmitidas de generación en
+              generación.
+            </p>
+            <a href="/categoria/" class="boton-principal">Ver catálogo de recetas</a>
+          </div>
+
+          <figure class="imagen-portada-clip">
+            <picture>
+              <source
+                type="image/avif"
+                srcset="
+                  ./img/salmorejo-principal.jpg?as=avif&width=450 450w,
+                  ./img/salmorejo-principal.jpg?as=avif&width=900 900w
+                "
+                sizes="(max-width: 767px) 90vw, 420px"
+              />
+              <source
+                type="image/webp"
+                srcset="
+                  ./img/salmorejo-principal.jpg?as=webp&width=450 450w,
+                  ./img/salmorejo-principal.jpg?as=webp&width=900 900w
+                "
+                sizes="(max-width: 767px) 90vw, 420px"
+              />
+              <img
+                src="./img/salmorejo-principal.jpg?width=600"
+                srcset="
+                  ./img/salmorejo-principal.jpg?width=450 450w,
+                  ./img/salmorejo-principal.jpg?width=900 900w
+                "
+                sizes="(max-width: 767px) 90vw, 420px"
+                alt="Detalle artesanal de un plato de salmorejo cordobés tradicional"
+                width="450"
+                height="340"
+              />
+            </picture>
+          </figure>
         </div>
       </section>
 
@@ -26,13 +80,36 @@
         <h2>Platos destacados</h2>
         <div class="grid-tarjetas">
           <article class="tarjeta-receta">
-            <img
-              src="./img/salmorejo-portada.jpg"
-              alt="Cuenco de salmorejo cordobés servido con jamón y huevo duro picado"
-              width="400"
-              height="260"
-              loading="lazy"
-            />
+            <picture>
+              <source
+                type="image/avif"
+                srcset="
+                  ./img/salmorejo-portada.jpg?as=avif&width=400 400w,
+                  ./img/salmorejo-portada.jpg?as=avif&width=800 800w
+                "
+                sizes="(max-width: 639px) 95vw, 480px"
+              />
+              <source
+                type="image/webp"
+                srcset="
+                  ./img/salmorejo-portada.jpg?as=webp&width=400 400w,
+                  ./img/salmorejo-portada.jpg?as=webp&width=800 800w
+                "
+                sizes="(max-width: 639px) 95vw, 480px"
+              />
+              <img
+                src="./img/salmorejo-portada.jpg?width=400"
+                srcset="
+                  ./img/salmorejo-portada.jpg?width=400 400w,
+                  ./img/salmorejo-portada.jpg?width=800 800w
+                "
+                sizes="(max-width: 639px) 95vw, 480px"
+                alt="Cuenco de salmorejo cordobés servido con jamón y huevo duro picado"
+                width="400"
+                height="260"
+                loading="lazy"
+              />
+            </picture>
             <div class="cuerpo-tarjeta">
               <h3>Salmorejo</h3>
               <p>La emulsión fría perfecta a base de tomate, pan de telera, ajo y aceite de oliva virgen extra.</p>
@@ -43,13 +120,36 @@
           </article>
 
           <article class="tarjeta-receta">
-            <img
-              src="./img/carrillada-portada.jpg"
-              alt="Ración de carrillada de cerdo ibérico guisada con salsa al vino Pedro Ximénez"
-              width="400"
-              height="260"
-              loading="lazy"
-            />
+            <picture>
+              <source
+                type="image/avif"
+                srcset="
+                  ./img/carrillada-portada.jpg?as=avif&width=400 400w,
+                  ./img/carrillada-portada.jpg?as=avif&width=800 800w
+                "
+                sizes="(max-width: 639px) 95vw, 480px"
+              />
+              <source
+                type="image/webp"
+                srcset="
+                  ./img/carrillada-portada.jpg?as=webp&width=400 400w,
+                  ./img/carrillada-portada.jpg?as=webp&width=800 800w
+                "
+                sizes="(max-width: 639px) 95vw, 480px"
+              />
+              <img
+                src="./img/carrillada-portada.jpg?width=400"
+                srcset="
+                  ./img/carrillada-portada.jpg?width=400 400w,
+                  ./img/carrillada-portada.jpg?width=800 800w
+                "
+                sizes="(max-width: 639px) 95vw, 480px"
+                alt="Ración de carrillada de cerdo ibérico guisada con salsa al vino Pedro Ximénez"
+                width="400"
+                height="260"
+                loading="lazy"
+              />
+            </picture>
             <div class="cuerpo-tarjeta">
               <h3>Carrillada al Pedro Ximénez</h3>
               <p>Corte meloso cocinado a fuego lento con vino dulce, verduras y especias tradicionales.</p>
